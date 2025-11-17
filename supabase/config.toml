@@ -1,0 +1,7 @@
+project_id = "doxrjychafasfychwiji"
+
+[functions.fetch-news]
+verify_jwt = false
+
+[functions.analyze-content]
+verify_jwt = false
